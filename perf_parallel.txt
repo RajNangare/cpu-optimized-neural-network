@@ -1,0 +1,22 @@
+
+ Performance counter stats for './nn_parallel':
+
+       121,663,999      task-clock:u                     #    3.614 CPUs utilized             
+                 0      context-switches:u               #    0.000 /sec                      
+                 0      cpu-migrations:u                 #    0.000 /sec                      
+             1,196      page-faults:u                    #    9.830 K/sec                     
+        90,781,249      instructions:u                   #    0.23  insn per cycle            
+       388,058,797      cycles:u                         #    3.190 GHz                       
+        21,734,013      branches:u                       #  178.640 M/sec                     
+            50,918      branch-misses:u                  #    0.23% of all branches           
+ #     84.5 %  tma_backend_bound      
+                                                  #      1.7 %  tma_bad_speculation    
+                                                  #      2.8 %  tma_frontend_bound     
+ #     11.0 %  tma_retiring           
+
+       0.033667782 seconds time elapsed
+
+       0.119183000 seconds user
+       0.002937000 seconds sys
+
+

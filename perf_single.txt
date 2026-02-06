@@ -1,0 +1,22 @@
+
+ Performance counter stats for './nn_single':
+
+        19,401,377      task-clock:u                     #    0.974 CPUs utilized             
+                 0      context-switches:u               #    0.000 /sec                      
+                 0      cpu-migrations:u                 #    0.000 /sec                      
+             1,171      page-faults:u                    #   60.357 K/sec                     
+        76,539,404      instructions:u                   #    1.10  insn per cycle            
+        69,511,334      cycles:u                         #    3.583 GHz                       
+        17,677,064      branches:u                       #  911.124 M/sec                     
+            48,853      branch-misses:u                  #    0.28% of all branches           
+ #     65.2 %  tma_backend_bound      
+                                                  #      1.9 %  tma_bad_speculation    
+                                                  #      3.1 %  tma_frontend_bound     
+ #     29.8 %  tma_retiring           
+
+       0.019918461 seconds time elapsed
+
+       0.017917000 seconds user
+       0.001991000 seconds sys
+
+
